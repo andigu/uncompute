@@ -1,0 +1,66 @@
+{
+  "expected": {
+    "toffoli": 1060,
+    "qubits": 112,
+    "clifford": 10532,
+    "tq_cost": 118720
+  },
+  "registers": [
+    {
+      "name": "x",
+      "label": "$X$ (21)"
+    },
+    {
+      "name": "k",
+      "label": "$k$ (33)"
+    }
+  ],
+  "phase_labels": {
+    "init": "Init",
+    "lookup": "Lookup",
+    "c0add": "$c_0$ add",
+    "rotate": "Rotate",
+    "vcompute": "$v$ compute",
+    "bias_sub": "Bias sub",
+    "product": "Product",
+    "bias_add": "Bias add",
+    "vuncompute": "$v$ uncompute",
+    "unrotate": "Unrotate",
+    "fixup": "Fixup"
+  },
+  "roles": [
+    {
+      "set": "X",
+      "name": "$X$ (input)"
+    },
+    {
+      "set": "k",
+      "name": "$k$ (accumulator)"
+    },
+    {
+      "set": "g2",
+      "name": "$g_2$ word"
+    },
+    {
+      "set": "shift",
+      "name": "Shift word"
+    },
+    {
+      "set": "wslope",
+      "name": "Slope word"
+    },
+    {
+      "set": "intercept",
+      "name": "Intercept word"
+    },
+    {
+      "set": "guard",
+      "name": "Guard bits"
+    },
+    {
+      "transient": true,
+      "name": "AND scratch",
+      "muted": true
+    }
+  ]
+}

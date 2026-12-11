@@ -16,6 +16,7 @@ emitted op stream. [results.jsonl](results.jsonl) holds the certified rows.
 
 | circuit | description | Toffoli | qubits | TQ-cost |
 |---|---|---:|---:|---:|
+| [almond_anf_booth](circuits/almond_anf_booth/README.md) | diagonal-folded ANF squarer and centered Booth interpolator | 980 | 138 | 135,240 |
 | [discovered](circuits/discovered/README.md) | discovered circuit | 1,140 | 142 | 161,880 |
 | [haner-piecewise](circuits/haner-piecewise/README.md) | baseline: Häner, Roetteler, and Svore (2018), arXiv:1805.12445 | 6,355 | 252 | 1,601,460 |
 

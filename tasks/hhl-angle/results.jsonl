@@ -1,2 +1,3 @@
-{"source": "circuits/discovered/circuit.py", "h_ops": "99e0420de4dad782c0e8f1b5e8429ebd1c49035fc603e417c02a54374ad7513c", "verdict": "OK", "toffoli": 1348, "qubits": 115, "tq_cost": 155020, "clifford": 56419.0, "ts": 1792036886}
-{"source": "circuits/haner-piecewise/circuit.py", "h_ops": "02aaa8b5751b4be201e5437ddbb128303a4d4fbbc0ac8def7ee304e6d7f9569f", "verdict": "OK", "toffoli": 16468, "qubits": 300, "tq_cost": 4940400, "clifford": 87473.0, "ts": 1792036888}
+{"source": "circuits/almond_bipartite_win16/circuit.py", "h_ops": "5fc268579a9a5e0deae3ce88b5cf9a937dae24bb665df7cb607488db847d539d", "verdict": "OK", "toffoli": 1060, "qubits": 112, "tq_cost": 118720, "clifford": 10532.0, "ts": 1796966794}
+{"source": "circuits/discovered/circuit.py", "h_ops": "99e0420de4dad782c0e8f1b5e8429ebd1c49035fc603e417c02a54374ad7513c", "verdict": "OK", "toffoli": 1348, "qubits": 115, "tq_cost": 155020, "clifford": 56419.0, "ts": 1796966795}
+{"source": "circuits/haner-piecewise/circuit.py", "h_ops": "02aaa8b5751b4be201e5437ddbb128303a4d4fbbc0ac8def7ee304e6d7f9569f", "verdict": "OK", "toffoli": 16468, "qubits": 300, "tq_cost": 4940400, "clifford": 87473.0, "ts": 1796966796}

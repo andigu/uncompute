@@ -15,6 +15,7 @@ emitted op stream. [results.jsonl](results.jsonl) holds the certified rows.
 
 | circuit | description | Toffoli | qubits | TQ-cost |
 |---|---|---:|---:|---:|
+| [almond_bipartite_win16](circuits/almond_bipartite_win16/README.md) | bipartite GF(2) phase repair and 16-bit windowed Horner evaluator | 1,060 | 112 | 118,720 |
 | [discovered](circuits/discovered/README.md) | discovered circuit | 1,348 | 115 | 155,020 |
 | [haner-piecewise](circuits/haner-piecewise/README.md) | baseline: Häner, Roetteler, and Svore (2018), arXiv:1805.12445 | 16,468 | 300 | 4,940,400 |
 

@@ -1,0 +1,93 @@
+{
+  "expected": {
+    "toffoli": 980,
+    "qubits": 138,
+    "clifford": 6133,
+    "tq_cost": 135240
+  },
+  "registers": [
+    {
+      "name": "ri",
+      "label": "$r_i$ (3\u00d78)",
+      "regs": 3
+    },
+    {
+      "name": "rj",
+      "label": "$r_j$ (3\u00d78)",
+      "regs": 3
+    },
+    {
+      "name": "k",
+      "label": "$k$ (25)"
+    }
+  ],
+  "phase_labels": {
+    "init": "Init",
+    "diffs": "Diffs",
+    "squarer": "Squarer",
+    "normalize": "Normalize",
+    "qrom": "QROM",
+    "mulsub": "MulSub",
+    "patch": "Patch",
+    "shift": "Shift",
+    "accumulate": "Accumulate",
+    "un-shift": "Shift\u207b\u00b9",
+    "un-patch": "Patch\u207b\u00b9",
+    "un-mulsub": "MulSub\u207b\u00b9",
+    "un-qrom": "QROM\u207b\u00b9",
+    "un-normalize": "Normalize\u207b\u00b9",
+    "un-squarer": "Squarer\u207b\u00b9",
+    "un-diffs": "Diffs\u207b\u00b9"
+  },
+  "roles": [
+    {
+      "set": "ri",
+      "name": "$r_i$ (input)"
+    },
+    {
+      "set": "rj",
+      "name": "$r_j$ (input)"
+    },
+    {
+      "set": "k",
+      "name": "$k$ (accumulator)"
+    },
+    {
+      "set": "sign",
+      "name": "Axis signs"
+    },
+    {
+      "set": "n2",
+      "name": "$n^2$ word"
+    },
+    {
+      "set": "exp-flag",
+      "name": "Exponent flags"
+    },
+    {
+      "set": "slope",
+      "name": "Slope word"
+    },
+    {
+      "set": "intercept",
+      "name": "Intercept word"
+    },
+    {
+      "set": "prod",
+      "name": "Centered Booth product"
+    },
+    {
+      "set": "widen_msb",
+      "name": "Fixed leading MSB"
+    },
+    {
+      "set": "shift_ext",
+      "name": "Shift extension wires"
+    },
+    {
+      "transient": true,
+      "name": "AND scratch",
+      "muted": true
+    }
+  ]
+}
